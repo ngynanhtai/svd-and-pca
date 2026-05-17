@@ -65,9 +65,9 @@ pip install numpy pandas matplotlib plotly scikit-learn
     -   **Option 2:** Observe clustering and verify prediction **Accuracy**.
 
     -   **Option 3:** Inspect the algorithm's compression and reconstruction capabilities.
-    -   
+      
     -   **Option 4:** Compare K values.
-    -   
+      
     -   **Option 5:** Update K and regenerate PCA.
 
 📂 Code Structure Details
