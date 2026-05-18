@@ -128,3 +128,12 @@ Using $K=150$ and `min_faces_per_person=70`:
 -   PCA-based Visualization in 3D Feature Space.
 
 -   Trade-off between Compression Ratio and Reconstruction Quality.
+
+📚 References
+--------------
+
+1.  Labelled Faces in the Wild (LFW) Dataset  
+    https://www.kaggle.com/datasets/jessicali9530/lfw-dataset
+
+2.  Gene Expression Cancer RNA-Seq Dataset  
+    https://www.kaggle.com/datasets/waalbannyantudre/gene-expression-cancer-rna-seq-donated-on-682016
